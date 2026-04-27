@@ -15,10 +15,16 @@ user_pref("extensions.activeThemeID", "firefox-compact-dark@mozilla.org");
 user_pref("browser.toolbars.bookmarks.visibility", "never");
 user_pref("browser.newtabpage.enabled", false);
 user_pref("browser.newtabpage.activity-stream.showSearch", false);
+user_pref("browser.newtabpage.enabled", false);
+user_pref("browser.newtabpage.activity-stream.feeds.topsites");
+user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false);
 
 // SEARCH
 user_pref("browser.urlbar.placeholderName", "DuckDuckGo");
 user_pref("browser.urlbar.placeholderName.private", "DuckDuckGo");
+user_pref("browser.newtabpage.activity-stream.improvesearch.topSiteSearchShortcuts.searchEngines", "DuckDuckGo");
+user_pref("browser.ml.chat.shortcuts", false);
+user_pref(browser.ml.chat.shortcuts.custom", false);
 
 // PERFORMANCE
 user_pref("network.prefetch-next", false);
